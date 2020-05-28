@@ -1,6 +1,4 @@
-
 ***
-
 **bool FBXCheckCompatibility(void)**
 
 summary:
@@ -17,15 +15,16 @@ remarks:
 ***
 
 
-
+***
 **unsigned long FBXGetErrorCount(void)**
 
 summary:
 
  returns total error count.
+***
 
 
-
+***
 **int FBXGetLastError(char* szMessage)**
 
 summary:
@@ -47,3 +46,4 @@ remarks:
  but mind if the function return *0*, the stack will automatically pop the last message even if *szMessage* is *null*.
 
  also, if no error occurred or no more error remaining on the stack, the function will return *-1*.
+***
