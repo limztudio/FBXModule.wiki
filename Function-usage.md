@@ -25,7 +25,7 @@ summary:
 
 
 ***
-**int FBXGetLastError(char/* szMessage)**
+**int FBXGetLastError(char\* szMessage)**
 
 summary:
 
