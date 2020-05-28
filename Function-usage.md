@@ -1,3 +1,6 @@
+
+***
+
 **bool FBXCheckCompatibility(void)**
 
 summary:
@@ -11,6 +14,7 @@ remarks:
  if *_SIMD_FMA* is defined, the function will test if the machine supports FMA3 instructions.
 
  note that FBXModule assumes SSE4 instructions are supported on the machine.
+***
 
 
 
