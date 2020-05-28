@@ -2,6 +2,7 @@
 **bool FBXCheckCompatibility(void)**
 >summary:
 >* this function will return true if any features of FBXModule is working on the processor.
+
 >remarks:
 >* if *_SIMD_AVX* is defined, the function will test if the machine supports AVX instructions.
 >* if *_SIMD_FMA* is defined, the function will test if the machine supports FMA3 instructions.
