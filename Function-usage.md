@@ -20,10 +20,10 @@
 >* returns last occurred error message and its length.
 
 >remarks:
->* basically, this function pops error message from a stack when it called.
->  but if *szMessage* is *null*, the function only returns the length of last error message without popping message.
->  so you can assign your buffer by the length to contain the error message.
->  then set *szMessage* to your buffer and call this function again. the message will be copied to your buffer.
->  this mechanism is similar with *MultiByteToWideChar(...)* or *WideCharToMultiByte(...)* functions of WinAPI.
->  but mind if the function return *0*, the stack will automatically pop the last message even if *szMessage* is *null*.
+>* basically, this function pops error message from a stack when it called.  
+>  but if *szMessage* is *null*, the function only returns the length of last error message without popping message.  
+>  so you can assign your buffer by the length to contain the error message.  
+>  then set *szMessage* to your buffer and call this function again. the message will be copied to your buffer.  
+>  this mechanism is similar with *MultiByteToWideChar(...)* or *WideCharToMultiByte(...)* functions of WinAPI.  
+>  but mind if the function return *0*, the stack will automatically pop the last message even if *szMessage* is *null*.  
 >  also, if no error occurred or no more error remaining on the stack, the function will return *-1*.
