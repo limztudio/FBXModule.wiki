@@ -2,8 +2,7 @@
 **bool FBXCheckCompatibility(void)**
 
 >summary:
-
-* this function will return true if any features of FBXModule is working on the processor.
+>* this function will return true if any features of FBXModule is working on the processor.
 
 >remarks:
 
